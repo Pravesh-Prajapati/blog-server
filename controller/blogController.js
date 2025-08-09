@@ -8,7 +8,6 @@ const passport = require('passport');
 const authMiddleware = require('../config/authMiddleware');
 // const format = require('date-fns/format');
 const { isBefore } = require('date-fns');
-const { getBlog } = require('../controller/blogController');
 const cloudinary = require("../utils/cloudinaryConfig");
 
 exports.getBlog = async (req, res) => {
